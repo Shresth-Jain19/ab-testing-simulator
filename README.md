@@ -32,7 +32,7 @@ This project analyzes the impact of an online ad campaign on user conversion usi
 - Grouped users by `test group`
 - Calculated conversion rates:
   - **Ad Group:** ~2.55%
-  - **PSA Group:** ~1.78%
+  - **PSA Group:** ~1.79%
 - Resulted in a **43% relative lift** from showing ads
 
 ### 2️⃣ Statistical Significance (Z-test)
@@ -81,7 +81,7 @@ This project analyzes the impact of an online ad campaign on user conversion usi
 | Metric                | Value        |
 | --------------------- | ------------ |
 | Conversion Rate (Ad)  | 2.55%        |
-| Conversion Rate (PSA) | 1.78%        |
+| Conversion Rate (PSA) | 1.79%        |
 | Lift                  | 43.09% ↑      |
 | p-value               | 0.0000 ✅    |
 | Extra Revenue         | ~$217,149.11 |
